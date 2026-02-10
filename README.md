@@ -26,7 +26,6 @@ Built with a strong focus on **clean UI**, **smooth animations**, **performance*
 - Next.js
 - React
 - Tailwind CSS
-- GSAP
 - Framer Motion
 - TanStack Query
 - shadcn/ui
@@ -37,5 +36,13 @@ Built with a strong focus on **clean UI**, **smooth animations**, **performance*
 
 > Live preview coming soon… 👀  
 (Will be updated after deployment)
+
+## 🙌 Acknowledgements
+
+This project was inspired in part by the excellent UI ideas and component patterns shared by **React Bits**.
+
+- React Bits → reactbits.dev
+
+Their work is a great resource for modern React & Next.js developers.
 
 ---
